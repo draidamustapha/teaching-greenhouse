@@ -1,6 +1,16 @@
 # Teaching Greenhouse
 
-Student-facing code and notebooks for [The Live Garden](https://aidamustapha.my/). Open the [Data Science field guide](https://aidamustapha.my/data-science.html) for explanations and reflection prompts.
+Student-facing code and notebooks for [The Live Garden](https://aidamustapha.my/).
+
+## Artificial Structures
+
+[Browse the Python examples](artificial-structures/README.md) or visit the [Python Code Shelf in the Live Garden](https://aidamustapha.my/data-structures#python-code).
+
+Start with **Collision Canyon: Double Hashing**: [Beginner Python](artificial-structures/collision-canyon/double_hashing_beginner.py) · [Elegant Python](artificial-structures/collision-canyon/double_hashing_elegant.py). Both scripts run in Thonny without extra packages.
+
+## Data Science
+
+Open the [Data Science field guide](https://aidamustapha.my/data-science.html) for explanations and reflection prompts.
 
 | Data Science lab | Launch |
 | --- | --- |
